@@ -57,35 +57,28 @@
 
   /* HERO */
   .hero{
-    position:relative;min-height:100vh;display:flex;align-items:center;
-    padding:120px 20px 60px;
+    position:relative;display:flex;align-items:center;
+    padding:110px 20px 60px;
     background:
       radial-gradient(circle at 12% 15%, rgba(0,81,58,.35), transparent 50%),
       radial-gradient(circle at 88% 80%, rgba(215,25,32,.14), transparent 45%),
       linear-gradient(180deg,#0d0d0d 0%,#111111 100%);
   }
-  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;max-width:1120px;margin:0 auto;width:100%}
+  .hero .wrap{max-width:1120px;width:100%}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .hero-banner{width:100%;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);margin-bottom:32px}
+  .hero-banner img{width:100%;height:auto;display:block}
+  .hero-tagline-mobile{display:none;text-align:center;color:var(--gris);font-size:14px;max-width:420px;margin:-14px auto 26px}
+  .hero-tagline-mobile b{color:var(--blanco)}
   .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(0,81,58,.25);border:1px solid rgba(0,81,58,.6);color:#4fd39a;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;border-radius:99px;margin-bottom:22px;font-family:'Oswald',sans-serif}
-  .hero h1{font-size:clamp(46px,7.5vw,84px);line-height:.95;margin-bottom:20px;text-transform:uppercase}
-  .hero h1 .accent{color:var(--rojo)}
-  .hero p{font-size:17px;color:var(--gris);max-width:480px;margin-bottom:32px}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
   .btn{display:inline-flex;align-items:center;gap:8px;font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;padding:15px 28px;border-radius:4px;cursor:pointer;border:none;transition:transform .15s,box-shadow .15s;text-transform:uppercase;letter-spacing:.06em}
   .btn:active{transform:scale(.97)}
   .btn-primary{background:var(--verde);color:var(--blanco);box-shadow:0 8px 24px rgba(0,81,58,.35)}
   .btn-primary:hover{box-shadow:0 10px 30px rgba(0,81,58,.55)}
   .btn-outline{background:transparent;color:var(--blanco);border:1px solid var(--border)}
   .btn-outline:hover{border-color:var(--blanco)}
-  .hero-mask{
-    position:relative;aspect-ratio:1/1;border-radius:12px;
-    background:linear-gradient(145deg,var(--card),#0d0d0d);
-    border:1px solid var(--border);
-    display:flex;align-items:center;justify-content:center;
-    box-shadow:0 30px 60px -20px rgba(0,0,0,.7);
-  }
-  .hero-mask img{width:56%;height:auto;filter:drop-shadow(0 14px 24px rgba(0,0,0,.5))}
-  .hero-mask .gold-frame{position:absolute;inset:14px;border:1px solid rgba(201,162,39,.4);border-radius:8px;pointer-events:none}
-  .social-strip{display:flex;gap:16px;margin-top:28px}
+  .social-strip{display:flex;gap:16px;margin-top:26px;justify-content:center}
   .social-pill{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--gris);font-family:'Oswald',sans-serif}
   .social-pill b{color:var(--blanco)}
 
@@ -207,9 +200,11 @@
   .footer-whatsapp a:hover{text-decoration:underline}
   footer p{color:var(--gris);font-size:12px;font-family:'Montserrat',sans-serif}
 
+  @media (max-width:560px){
+    .hero-tagline-mobile{display:block}
+  }
   @media (max-width:820px){
-    .hero-grid{grid-template-columns:1fr}
-    .hero-mask{max-width:300px;margin:0 auto;font-size:90px}
+    .hero{padding-top:100px}
     .about-grid{grid-template-columns:1fr}
     .about-visual{order:-1}
     .contact-grid{grid-template-columns:1fr}
@@ -243,23 +238,19 @@
 </header>
 
 <section class="hero">
-  <div class="hero-grid">
-    <div>
-      <div class="eyebrow">⚽ Fútbol · Lucha Libre · México</div>
-      <h1>Afición sin rostro.<br><span class="accent">Pasión sin límites.</span></h1>
-      <p>Fútbol, humor y cultura mexicana desde la máscara. La afición que vive el mundial con la cara tapada y el corazón destapado.</p>
-      <div class="hero-actions">
-        <a href="#tienda" class="btn btn-primary">Comprar merch</a>
-        <a href="https://instagram.com/enmascaradosmx" target="_blank" class="btn btn-outline">Ver contenido</a>
-      </div>
-      <div class="social-strip">
-        <div class="social-pill">📸 <b>@enmascaradosmx</b></div>
-        <div class="social-pill">🎵 <b>TikTok</b></div>
-      </div>
+  <div class="wrap">
+    <h1 class="sr-only">ENMASCARADOSMX — Afición sin rostro. Pasión sin límites.</h1>
+    <div class="hero-banner">
+      <img src="assets/fotos/hero-banner.jpg" alt="ENMASCARADOSMX. Afición sin rostro, pasión sin límites. Fútbol, humor y merch con identidad mexicana.">
     </div>
-    <div class="hero-mask">
-      <img src="assets/logo-color-transp.png" alt="Isotipo Enmascarados MX">
-      <div class="gold-frame"></div>
+    <p class="hero-tagline-mobile"><b>Afición sin rostro. Pasión sin límites.</b><br>Fútbol, humor y merch con identidad mexicana.</p>
+    <div class="hero-actions">
+      <a href="#tienda" class="btn btn-primary">Comprar merch</a>
+      <a href="https://instagram.com/enmascaradosmx" target="_blank" class="btn btn-outline">Ver contenido</a>
+    </div>
+    <div class="social-strip">
+      <div class="social-pill">📸 <b>@enmascaradosmx</b></div>
+      <div class="social-pill">🎵 <b>TikTok</b></div>
     </div>
   </div>
 </section>
