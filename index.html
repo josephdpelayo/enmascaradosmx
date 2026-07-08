@@ -5,9 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ENMASCARADOSMX — Afición sin rostro. Pasión sin límites.</title>
 <meta name="description" content="ENMASCARADOSMX — mercancía oficial. Fútbol, humor y cultura mexicana desde la máscara.">
+<link rel="canonical" href="https://enmascaradosmx.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enmascaradosmx.vercel.app/">
+<meta property="og:title" content="ENMASCARADOSMX — Afición sin rostro. Pasión sin límites.">
+<meta property="og:description" content="Fútbol, humor y merch con identidad mexicana. Playeras, gorras y accesorios de la afición enmascarada.">
+<meta property="og:image" content="https://enmascaradosmx.vercel.app/assets/fotos/hero-banner.jpg">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ENMASCARADOSMX — Afición sin rostro. Pasión sin límites.">
+<meta name="twitter:description" content="Fútbol, humor y merch con identidad mexicana.">
+<meta name="twitter:image" content="https://enmascaradosmx.vercel.app/assets/fotos/hero-banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
@@ -15,6 +26,8 @@
   :root{
     --verde:#00513A;
     --rojo:#D71920;
+    --rojo-text:#FF5A63;
+    --verde-text:#4FD39A;
     --dorado:#C9A227;
     --blanco:#F8F7F2;
     --negro:#111111;
@@ -47,12 +60,12 @@
   .logo img{height:32px;width:auto}
   .logo-text{display:flex;align-items:center;gap:10px;font-family:'Oswald',sans-serif;font-weight:500;font-size:15px;letter-spacing:.14em}
   .logo-text .dash{width:14px;height:1px;background:rgba(255,255,255,.4)}
-  .logo-text span{color:var(--rojo);font-weight:700}
+  .logo-text span{color:var(--rojo-text);font-weight:700}
   .nav-links{display:flex;gap:30px;font-family:'Oswald',sans-serif;font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.08em}
   .nav-links a{opacity:.8;transition:opacity .15s,color .15s}
   .nav-links a:hover{opacity:1;color:var(--verde)}
   .nav-cta{background:var(--verde);color:var(--blanco);font-weight:600;font-size:13px;padding:11px 20px;border-radius:4px;white-space:nowrap;text-transform:uppercase;letter-spacing:.08em;font-family:'Oswald',sans-serif}
-  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px}
+  .burger{display:none;flex-direction:column;gap:5px;justify-content:center;align-items:center;cursor:pointer;background:none;border:none;width:44px;height:44px;padding:0}
   .burger span{width:22px;height:2px;background:var(--blanco)}
 
   /* HERO */
@@ -70,7 +83,7 @@
   .hero-banner img{width:100%;height:auto;display:block}
   .hero-tagline-mobile{display:none;text-align:center;color:var(--gris);font-size:14px;max-width:420px;margin:-14px auto 26px}
   .hero-tagline-mobile b{color:var(--blanco)}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(0,81,58,.25);border:1px solid rgba(0,81,58,.6);color:#4fd39a;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;border-radius:99px;margin-bottom:22px;font-family:'Oswald',sans-serif}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(0,81,58,.25);border:1px solid rgba(0,81,58,.6);color:var(--verde-text);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;border-radius:99px;margin-bottom:22px;font-family:'Oswald',sans-serif}
   .hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
   .btn{display:inline-flex;align-items:center;gap:8px;font-family:'Oswald',sans-serif;font-weight:600;font-size:16px;padding:15px 28px;border-radius:4px;cursor:pointer;border:none;transition:transform .15s,box-shadow .15s;text-transform:uppercase;letter-spacing:.06em}
   .btn:active{transform:scale(.97)}
@@ -91,7 +104,7 @@
 
   /* CATEGORY FILTER */
   .cat-filter{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:40px}
-  .cat-chip{background:var(--card);border:1px solid var(--border);color:var(--gris);font-size:13px;font-weight:500;padding:9px 18px;border-radius:99px;cursor:pointer;transition:all .15s;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .cat-chip{background:var(--card);border:1px solid var(--border);color:var(--gris);font-size:13px;font-weight:500;padding:12px 18px;min-height:44px;border-radius:99px;cursor:pointer;transition:all .15s;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.06em}
   .cat-chip.active{background:var(--verde);border-color:var(--verde);color:var(--blanco)}
   .cat-chip:hover{border-color:var(--verde)}
 
@@ -109,13 +122,14 @@
     border-bottom:1px solid var(--border);position:relative;
   }
   .product-tag{position:absolute;top:10px;left:10px;background:var(--dorado);color:#1a1400;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:99px;font-family:'Oswald',sans-serif}
+  .product-tag-outline{background:rgba(0,81,58,.5);color:var(--verde-text);border:1px solid rgba(79,211,154,.5)}
   .product-cat{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:var(--gris);font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;padding:4px 9px;border-radius:99px;font-family:'Oswald',sans-serif}
   .product-body{padding:16px}
   .product-name{font-weight:700;font-size:15px;margin-bottom:4px;font-family:'Montserrat',sans-serif}
   .product-desc{font-size:12px;color:var(--gris);margin-bottom:12px;font-family:'Montserrat',sans-serif}
   .product-foot{display:flex;align-items:center;justify-content:space-between}
   .product-price{font-size:24px;color:var(--verde)}
-  .product-buy{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--blanco);font-size:12px;font-weight:600;padding:9px 14px;border-radius:4px;cursor:pointer;transition:background .15s;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.06em}
+  .product-buy{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--blanco);font-size:12px;font-weight:600;padding:12px 16px;min-height:44px;border-radius:4px;cursor:pointer;transition:background .15s;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.06em}
   .product-buy:hover{background:var(--verde);border-color:var(--verde)}
 
   /* ABOUT */
@@ -176,6 +190,7 @@
     width:calc(100% - 40px);max-width:420px;
   }
   .cart-bar.show{transform:translateX(-50%) translateY(0)}
+  body.cart-active{padding-bottom:96px}
   .cart-info{font-size:13px;font-family:'Montserrat',sans-serif}
   .cart-info b{display:block;font-size:14px}
   .cart-info span{color:var(--gris);font-size:12px}
@@ -196,7 +211,7 @@
   .footer-social a.footer-social-mark img{height:20px;width:auto}
   .footer-social a:hover{border-color:var(--verde);background:rgba(0,81,58,.15)}
   .footer-whatsapp{margin-bottom:14px}
-  .footer-whatsapp a{color:var(--verde);font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+  .footer-whatsapp a{color:var(--verde-text);font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
   .footer-whatsapp a:hover{text-decoration:underline}
   footer p{color:var(--gris);font-size:12px;font-family:'Montserrat',sans-serif}
 
@@ -208,7 +223,7 @@
     .about-grid{grid-template-columns:1fr}
     .about-visual{order:-1}
     .contact-grid{grid-template-columns:1fr}
-    .nav-links{position:fixed;top:66px;left:0;right:0;bottom:0;background:var(--negro);flex-direction:column;padding:30px 24px;gap:0;transform:translateX(100%);transition:transform .25s;z-index:99}
+    .nav-links{position:fixed;top:66px;left:0;right:0;height:calc(100vh - 66px);height:calc(100dvh - 66px);background:var(--negro);flex-direction:column;padding:30px 24px;gap:0;transform:translateX(100%);transition:transform .25s;z-index:99;overflow-y:auto}
     .nav-links.open{transform:translateX(0)}
     .nav-links a{padding:16px 0;border-bottom:1px solid var(--border);width:100%}
     .nav-cta{display:none}
@@ -221,7 +236,7 @@
 <header>
   <div class="nav">
     <div class="logo">
-      <img src="assets/logo-mono-verde-blanco-transp.png" alt="Enmascarados MX">
+      <img src="assets/logo-mono-verde-blanco-transp.png" alt="">
       <div class="logo-text"><span class="dash"></span>ENMASCARADOS<span>MX</span><span class="dash"></span></div>
     </div>
     <nav class="nav-links" id="navLinks">
@@ -231,7 +246,7 @@
       <a href="#contacto">Contacto</a>
     </nav>
     <a href="#tienda" class="nav-cta">Comprar merch</a>
-    <button class="burger" id="burgerBtn" aria-label="Menú">
+    <button class="burger" id="burgerBtn" aria-label="Menú" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -323,16 +338,16 @@
     </div>
     <form class="contact-form" onsubmit="return sendContact(event)">
       <div class="field">
-        <label>Nombre</label>
-        <input type="text" required placeholder="Tu nombre">
+        <label for="ct-nombre">Nombre</label>
+        <input id="ct-nombre" type="text" required placeholder="Tu nombre">
       </div>
       <div class="field">
-        <label>Correo o teléfono</label>
-        <input type="text" required placeholder="Cómo te contactamos">
+        <label for="ct-contacto">Correo o teléfono</label>
+        <input id="ct-contacto" type="text" required placeholder="Cómo te contactamos">
       </div>
       <div class="field">
-        <label>Motivo</label>
-        <select>
+        <label for="ct-motivo">Motivo</label>
+        <select id="ct-motivo">
           <option>Colaboración / marca</option>
           <option>Evento / boletos</option>
           <option>Fotografía / contenido</option>
@@ -340,8 +355,8 @@
         </select>
       </div>
       <div class="field">
-        <label>Mensaje</label>
-        <textarea required placeholder="Cuéntanos tu idea..."></textarea>
+        <label for="ct-mensaje">Mensaje</label>
+        <textarea id="ct-mensaje" required placeholder="Cuéntanos tu idea..."></textarea>
       </div>
       <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Enviar</button>
     </form>
@@ -358,7 +373,7 @@
 
 <footer>
   <div class="footer-logo">
-    <img src="assets/logo-mono-verde-blanco-transp.png" alt="Enmascarados MX">
+    <img src="assets/logo-mono-verde-blanco-transp.png" alt="">
     <div class="logo-text"><span class="dash"></span>ENMASCARADOS<span>MX</span><span class="dash"></span></div>
   </div>
   <div class="footer-social">
@@ -377,12 +392,12 @@
 const PRODUCTS = [
   {id:'p1', cat:'Playeras', name:'Playera negra · Logo mono', desc:'Logo pequeño al pecho, blanco monocromático', price:399, emoji:'👕', tag:null},
   {id:'p2', cat:'Playeras', name:'Playera blanca · Marca completa', desc:'Logo verde/rojo/dorado al pecho', price:399, emoji:'👕', tag:null},
-  {id:'p3', cat:'Playeras', name:'"Afición sin rostro"', desc:'Frase grande en espalda, logo al frente', price:429, emoji:'👕', tag:'Frase'},
-  {id:'p4', cat:'Playeras', name:'"Y si sí?"', desc:'Edición mundial, frase en espalda', price:429, emoji:'👕', tag:'Mundial'},
+  {id:'p3', cat:'Playeras', name:'"Afición sin rostro"', desc:'Frase grande en espalda, logo al frente', price:429, emoji:'👕', tag:'Frase', tagType:'outline'},
+  {id:'p4', cat:'Playeras', name:'"Y si sí?"', desc:'Edición mundial, frase en espalda', price:429, emoji:'👕', tag:'Mundial', tagType:'outline'},
   {id:'p5', cat:'Gorras', name:'Gorra verde · Isotipo bordado', desc:'Bordado blanco o dorado, ajustable', price:329, emoji:'🧢', tag:null},
-  {id:'p6', cat:'Accesorios', name:'Hoodie negro · Logo al pecho', desc:'Minimalista, corte streetwear', price:799, emoji:'🥋', tag:'Premium'},
+  {id:'p6', cat:'Accesorios', name:'Hoodie negro · Logo al pecho', desc:'Minimalista, corte streetwear', price:799, emoji:'🥋', tag:'Premium', tagType:'gold'},
   {id:'p7', cat:'Stickers', name:'Sticker pack Enmascarados', desc:'Máscara + frases cortas, 5 piezas', price:99, emoji:'🏷️', tag:null},
-  {id:'p8', cat:'Edición Mundial', name:'Playera retro fútbol MX', desc:'Diseño edición limitada del mundial', price:449, emoji:'👕', tag:'Limitada'},
+  {id:'p8', cat:'Edición Mundial', name:'Playera retro fútbol MX', desc:'Diseño edición limitada del mundial', price:449, emoji:'👕', tag:'Limitada', tagType:'gold'},
 ];
 const CATEGORIES = ['Todos','Playeras','Gorras','Stickers','Edición Mundial','Accesorios'];
 let activeCat = 'Todos';
@@ -407,7 +422,7 @@ function renderProducts(){
   grid.innerHTML = items.map(p => `
     <div class="product-card">
       <div class="product-img">
-        ${p.tag ? `<span class="product-tag">${p.tag}</span>` : ''}
+        ${p.tag ? `<span class="product-tag ${p.tagType==='outline'?'product-tag-outline':''}">${p.tag}</span>` : ''}
         <span class="product-cat">${p.cat}</span>
         ${p.emoji}
       </div>
@@ -435,26 +450,28 @@ function updateCartBar(){
   const total = ids.reduce((s,id)=>s+cart[id]*PRODUCTS.find(p=>p.id===id).price,0);
   if(count > 0){
     bar.classList.add('show');
+    document.body.classList.add('cart-active');
     document.getElementById('cartCount').textContent = count + (count===1?' producto':' productos');
     document.getElementById('cartTotal').textContent = '$' + total.toLocaleString('es-MX') + ' MXN';
   } else {
     bar.classList.remove('show');
+    document.body.classList.remove('cart-active');
   }
 }
 
 function checkoutWhatsApp(){
   const ids = Object.keys(cart);
   if(!ids.length) return;
-  let msg = 'Hola! Quiero pedir:%0A';
+  let msg = 'Hola! Quiero pedir:\n';
   let total = 0;
   ids.forEach(id=>{
     const p = PRODUCTS.find(x=>x.id===id);
     const qty = cart[id];
     total += p.price*qty;
-    msg += `- ${qty}x ${p.name} ($${p.price} c/u)%0A`;
+    msg += `- ${qty}x ${p.name} ($${p.price} c/u)\n`;
   });
-  msg += `%0ATotal: $${total} MXN`;
-  window.open(`https://wa.me/52XXXXXXXXXX?text=${msg}`, '_blank');
+  msg += `\nTotal: $${total} MXN`;
+  window.open(`https://wa.me/52XXXXXXXXXX?text=${encodeURIComponent(msg)}`, '_blank');
 }
 
 function sendContact(e){
@@ -467,8 +484,14 @@ function sendContact(e){
 // Menú móvil
 const burgerBtn = document.getElementById('burgerBtn');
 const navLinks = document.getElementById('navLinks');
-burgerBtn.addEventListener('click', ()=> navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=> navLinks.classList.remove('open')));
+burgerBtn.addEventListener('click', ()=>{
+  const open = navLinks.classList.toggle('open');
+  burgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>{
+  navLinks.classList.remove('open');
+  burgerBtn.setAttribute('aria-expanded', 'false');
+}));
 
 renderCatFilter();
 renderProducts();
