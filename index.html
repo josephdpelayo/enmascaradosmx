@@ -128,13 +128,16 @@
   /* ABOUT */
   .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
   .about-visual{
-    aspect-ratio:4/3;border-radius:10px;border:1px solid var(--border);
+    aspect-ratio:4/5;border-radius:10px;border:1px solid var(--border);
     background:linear-gradient(160deg,var(--card),#0d0d0d);
     display:flex;align-items:center;justify-content:center;
-    position:relative;
+    position:relative;overflow:hidden;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.6);
   }
-  .about-visual img{width:38%;height:auto;filter:drop-shadow(0 14px 24px rgba(0,0,0,.5))}
-  .about-visual .gold-frame{position:absolute;inset:14px;border:1px solid rgba(201,162,39,.35);border-radius:6px}
+  .about-visual img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:contrast(1.12) saturate(1.08) brightness(.95)}
+  .about-visual::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,81,58,.15) 0%,transparent 30%,rgba(10,10,10,.55) 100%);pointer-events:none}
+  .about-visual .gold-frame{position:absolute;inset:14px;border:1px solid rgba(201,162,39,.45);border-radius:6px;z-index:2}
+  .about-visual .about-caption{position:absolute;left:20px;bottom:16px;z-index:2;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--blanco);text-shadow:0 2px 8px rgba(0,0,0,.8)}
   .about-copy .eyebrow{margin-bottom:16px}
   .about-copy h2{font-size:clamp(30px,4.5vw,46px);margin-bottom:18px;text-transform:uppercase}
   .about-copy p{color:var(--gris);font-size:15px;margin-bottom:14px}
@@ -276,8 +279,9 @@
 <section class="section" id="nosotros">
   <div class="wrap about-grid">
     <div class="about-visual">
-      <img src="assets/logo-mono-verde-transp.png" alt="Máscara Enmascarados MX">
+      <img src="assets/fotos/fundadores-azteca.jpg" alt="Fundadores de Enmascarados MX en el Estadio Ciudad de México">
       <div class="gold-frame"></div>
+      <div class="about-caption">Enmascarados MX · Estadio Ciudad de México</div>
     </div>
     <div class="about-copy">
       <div class="eyebrow">Quiénes somos</div>
